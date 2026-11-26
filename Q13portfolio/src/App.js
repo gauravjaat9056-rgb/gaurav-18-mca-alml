@@ -22,7 +22,7 @@ function App() {
     <div className="portfolio">
       <header className="header">
         <nav className="nav" aria-label="Main navigation">
-          <a className="brand" href="#home" aria-label="Krishna portfolio home">
+          <a className="brand" href="#home" aria-label="Gaurav portfolio home">
             Krishna<span>.</span>
           </a>
           <div className="nav-links">
@@ -37,9 +37,9 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-copy">
-            <p className="eyebrow">MCA Student &amp; Web Developer</p>
+            <p className="eyebrow">MCA AIML Student &amp; Web Developer</p>
             <h1>
-              Hi, I'm <span>Krishna</span>
+              Hi, I'm <span>Gaurav</span>
             </h1>
             <p className="hero-description">
               I build clean, responsive and user-friendly websites using modern
@@ -66,7 +66,7 @@ function App() {
           </div>
           <div className="about-card">
             <p>
-              I am Krishna, a passionate web developer and MCA student at GLA
+              I am Gaurav, a passionate web developer and MCA AIML student at GLA
               University. I enjoy turning ideas into polished digital experiences
               and continuously improving my skills.
             </p>
@@ -74,7 +74,7 @@ function App() {
               <span className="education-icon" aria-hidden="true">ED</span>
               <div>
                 <strong>Education</strong>
-                <p>Master of Computer Applications (MCA)</p>
+                <p>Master of Computer Applications Artificial intelligence and machine learning (MCA AIML)</p>
               </div>
             </div>
           </div>
@@ -126,16 +126,16 @@ function App() {
             <h2>Have a project in mind?</h2>
           </div>
           <div className="contact-details">
-            <a href="mailto:krishna.kumar_mca26@gla.ac.in">
-              krishna.kumar_mca26@gla.ac.in
+            <a href="gauravjaat9056@gmail.com">
+              gauravjaat9056@gmail.com
             </a>
-            <a href="tel:+919369356608">+91 93693 56608</a>
+            <a href="tel:+919058195641">+91 90581 95641</a>
           </div>
         </section>
       </main>
 
       <footer>
-        <p>© {new Date().getFullYear()} Krishna. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Gaurav. All rights reserved.</p>
       </footer>
     </div>
   );
