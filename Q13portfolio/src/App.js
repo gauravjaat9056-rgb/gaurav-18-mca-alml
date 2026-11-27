@@ -23,7 +23,7 @@ function App() {
       <header className="header">
         <nav className="nav" aria-label="Main navigation">
           <a className="brand" href="#home" aria-label="Gaurav portfolio home">
-            Krishna<span>.</span>
+            gaurav <span>.</span>
           </a>
           <div className="nav-links">
             <a href="#about">About</a>
